@@ -18,19 +18,20 @@ Vul de eerste twee kolommen in vóór je de pagina opent. Trede: herkomst, speci
 
 | vraag | mijn voorspelling (kleur) | beslissende trede | uitkomst in de   browser | juist? |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
-| 7 | | | | |
-| 8 | | | | |
-| 9 | | | | |
-| 10 | | | | |
+|  1 | green | herkomst      | green | Y |
+|  2 | blue  | volgorde      | blue  | Y |
+|  3 | red   | specificiteit | red   | Y |
+|  4 | red   | volgorde      | red   | Y |
+|  5 | blue  | specificiteit | blue  | Y |
+|  6 | blue  | specificiteit | blue  | Y |
+|  7 | red   | overerving    | red   | Y |
+|  8 | blue  | herkomst      | blue  | Y |
+|  9 | red   | important     | red   | Y |
+| 10 | green | error         | green | Y |
 
 Bij welke vraag zat je fout, en wat was de reden? (Alles juist? Welke vraag duurde het langst, en waarom?)
 
+8. Ik was in de war
 ## 4. De nabouw
 
 - Welke selector koos je voor de links in de navigatie, en waarom geen class?
