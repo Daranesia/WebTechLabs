@@ -1,3 +1,78 @@
 :root {
-    
+    --color-paper:  #fbf7f0;
+    --color-ink:    #2b2b2b;
+    --color-damped: #6b6b6b;
+    --color-accent: #b5451b;
+    --color-zebra:  #f1e9dc;
+    --font-headers: Georgia;
+    --font-text: Verdana;
+    font-size: 16px;
+    --size-s: 0.25rem;
+    --text-line-height: 1.6;
+}
+
+body {
+    background-color: var(--color-paper);
+    font-family: var(--font-text);
+    line-height: var(--text-line-height);
+}
+
+.intro {
+    font-size: 1.25rem;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-headers);
+    font-weight: 400;
+}
+
+h1 {
+    color: var(--color-accent);
+    font-size: 3rem;
+    font-weight: 100;
+}
+
+.slogan {
+    font-style: italic;
+    color: var(--color-damped);
+}
+
+h2 {
+    color: var(--color-ink);
+}
+
+h3 {
+    color: var(--color-damped);
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a {
+    color: var(--color-accent);
+}
+
+.kaart li:nth-child(2n-1) {
+    background-color: var(--color-zebra);
+}
+
+#praktisch strong {
+    color: var(--color-accent);
+}
+
+.prijs {
+    font-style: italic;
+    color: var(--color-damped);
+
+}
+
+strong {
+  color: var(--color-accent);
+}
+
+footer, footer a{
+    text-align: center;
+    color: var(--color-damped);
 }
