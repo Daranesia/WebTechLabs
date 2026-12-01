@@ -16,12 +16,11 @@
 p, h2 {
     font-family: var(--font-text);
     color: var(--color-text);
-    
 }
 
 h2 {
     letter-spacing: var(--font-text-distance);
-    top: 50%;
+    margin-top: 9rem;
     box-sizing: border-box;
 }
 
@@ -30,15 +29,43 @@ body ul {
     width: 100%;
     margin: 0rem;
     padding: 0rem;
+    height: 250vh;
 }
 
 li {
     text-align: center;
     height: 50vh;
-    width: 100%;
+    width: 100vw;
 }
 
 .tomato {
     background-color: var(--color-tomato);
     padding: 5rem;
+}
+
+.orangered {
+    background-color: var(--color-orangered);
+    padding: 5rem;
+}
+
+
+.coral {
+    background-color: var(--color-coral);
+    padding: 5rem;
+}
+
+.lightsalmon {
+    background-color: var(--color-lightsalmon);
+    padding: 5rem;
+}
+
+
+.darkorange {
+    background-color: var(--color-darkorange);
+    padding: 5rem;
+}
+
+.codes span:nth-child(2) {
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
 }
