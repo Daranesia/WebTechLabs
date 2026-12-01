@@ -4,5 +4,27 @@
     --colour-dark:       #26532B;
     --colour-damped:     #399E5A;
     --colour-accent:     #AB4E68;
+    --font-header: Georgia; /*raleway*/
+    --font-text: Helvetica;
 }
 
+header {
+    text-decoration: none;
+    background-color: var(--colour-damped);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-ink);
+}
+
+nav a:hover, nav a:focus{
+    color: var(--colour-accent);
+    font-size: 1.1rem;
+}
+
+body {
+    font-family: var(--font-text);
+    color: var(--colour-ink);
+    background-color: #90BEDE;
+}
