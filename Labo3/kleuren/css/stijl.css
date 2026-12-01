@@ -2,7 +2,43 @@
 
 /* === tokens === */
 :root {
-
+    --color-tomato: #FF6347;
+    --color-orangered: #FF4500;
+    --color-coral: #FF7F50;
+    --color-lightsalmon: #FFA07A;
+    --color-darkorange: #FF8C00;
+    --color-text: #FFFFFF;
+    --font-text: Arial;
+    --font-text-distance: 0.25rem;
 }
 
 /* === your rules === */
+p, h2 {
+    font-family: var(--font-text);
+    color: var(--color-text);
+    
+}
+
+h2 {
+    letter-spacing: var(--font-text-distance);
+    top: 50%;
+    box-sizing: border-box;
+}
+
+body ul {
+    list-style: none;
+    width: 100%;
+    margin: 0rem;
+    padding: 0rem;
+}
+
+li {
+    text-align: center;
+    height: 50vh;
+    width: 100%;
+}
+
+.tomato {
+    background-color: var(--color-tomato);
+    padding: 5rem;
+}
