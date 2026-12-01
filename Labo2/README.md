@@ -7,16 +7,16 @@ Naam: Daranesia
 Welke elementen raakt elke selector? Eén zin per selector.
 
 - a. `header nav ul li a`: specifiek de links van nav in de header
-- b. `article > p`: een p die rechtstreeks na een artikel staat
-- c. `.uren li:nth-child(3)`: 
-- d. `h2 ~ p`: elke p die rechtstreeks voor een h2 staat
-- e. `.rassen li:first-child`: elke 
+- b. `article > p`: een p die rechtstreeks in een artikel staat
+- c. `.uren li:nth-child(3)`: de openingsuren op woensdag
+- d. `h2 ~ p`: alle paragrafen die na (niet per se direct) een h2 komen
+- e. `.rassen li:first-child`: de lijst met hondenrassen
 
 ## 3. Voorspel, dan kijk
 
 Vul de eerste twee kolommen in vóór je de pagina opent. Trede: herkomst, specificiteit, volgorde of overerving (of iets anders, benoem het).
 
-| vraag | mijn voorspelling (kleur) | beslissende trede | uitkomst in de browser | juist? |
+| vraag | mijn voorspelling (kleur) | beslissende trede | uitkomst in de   browser | juist? |
 |---|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |

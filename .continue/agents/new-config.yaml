@@ -1,0 +1,29 @@
+# This is an example configuration file
+# To learn more, see the full config.yaml reference: https://docs.continue.dev/reference
+
+name: ThanatosServer Config
+version: 1.0.0
+schema: v1
+
+# Define which models can be used
+# https://docs.continue.dev/customization/models
+models:
+  - name: Devstral 2 - Fast Responses
+    provider: ollama
+    model: Devstral-Small2-Q4KM:FastCoding
+    apiBase: http://100.67.211.5:11434
+
+  - name: Devstral 2 - Deep Context
+    provider: ollama
+    model: Devstral-Small2-Q4KM:DeepContext
+    apiBase: http://100.67.211.5:11434
+
+  - name: Qwen 3.8 - Quick Chats
+    provider: ollama
+    model: Qwen-3.8-IQ4XS:DailyDriver
+    apiBase: http://100.67.211.5:11434
+
+  - name: Qwen Coder 3 - Problem Solving
+    provider: ollama
+    model: Qwen-Coder-3-Q4KM:DeepCoding
+    apiBase: http://100.67.211.5:11434
