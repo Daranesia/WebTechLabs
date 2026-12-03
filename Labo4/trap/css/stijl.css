@@ -2,7 +2,49 @@
 
 /* === tokens === */
 :root {
-
+    --color-first: #1446a0;
+    --color-second: #db3069;
+    --color-third: #f5d547;
+    --color-fourth: #ebebd3;
 }
 
 /* === your rules === */
+.trap {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    width: 100vw;
+    height: 100vh;
+}
+
+.trede {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: white;
+}
+
+.trede:nth-child(1) {
+    background-color: var(--color-first);
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+.trede:nth-child(2) {
+    background-color: var(--color-second);
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+.trede:nth-child(3) {
+    background-color: var(--color-third);
+    grid-column: 3 / 4;
+    grid-row: 3 / 4;
+}
+.trede:nth-child(4) {
+    background-color: var(--color-fourth);
+    grid-column: 4 / 5;
+    grid-row: 4 / 5;
+    color: #2b2b2b;
+}
