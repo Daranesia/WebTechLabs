@@ -2,7 +2,55 @@
 
 /* === tokens === */
 :root {
-
+    --width-max: 40rem;
+    --color-ink: #000000;
+    --color-text: #282827;
+    --color-accent: #fccc00;
+    --color-paper: #ffffff;
+    --color-hover: #333333;
+    --font-body: Arial, Helvetica, sans-serif;
 }
 
 /* === your rules === */
+body {
+    font-family: var(--font-body);
+    box-sizing: border-box;
+    max-width: var(--width-max);
+    text-align: center;
+    margin: 12rem auto 0;
+    background-color: var(--color-paper);
+}
+
+h2, h2 span {
+    font-size: 4rem;
+    font-weight: 700;
+    font-family: var(--font-body);
+    padding: 0;
+    margin-bottom: 1.5rem;
+    color: var(--color-text);
+}
+
+span {
+    border-bottom: 0.75rem solid var(--color-accent);
+    border-radius: 50%;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 3.25rem;
+}
+
+a {
+    font-weight: 100;
+    background-color: var(--color-ink);
+    color: var(--color-paper);
+    text-decoration: none;
+    padding: 0.5rem;
+    border: 0.1rem solid var(--color-ink);
+    border-radius: 0.5rem;
+}
+
+a:hover, a:focus {
+    background-color: var(--color-hover);
+    border-color: var(--color-text);
+}

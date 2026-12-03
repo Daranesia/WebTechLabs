@@ -13,15 +13,18 @@
 }
 
 /* === your rules === */
-p, h2 {
+* {
+    box-sizing: border-box;
     font-family: var(--font-text);
     color: var(--color-text);
+}
+p, h2 {
+
 }
 
 h2 {
     letter-spacing: var(--font-text-distance);
     margin-top: 9rem;
-    box-sizing: border-box;
 }
 
 body ul {
