@@ -2,7 +2,52 @@
 
 /* === tokens === */
 :root {
-
+    --color-background: #ec4b03;
+    --color-circle: #b99ec1;
+    --color-square: #f9b700;
+    --color-borders: #000000;
+    --space-borders: 0.75rem;
+    --space-bigsquare: 90vh;
+    --space-innerspacing: 5vh;
+    --space-circlesize: 70%;
+    --space-smallsquare: 90%;
+    --space-circlemargin: 15%;
+    --space-squaremargin: -7%;
+    --font-text: Georgia;
 }
 
 /* === your rules === */
+* {
+    box-sizing: border-box;
+}
+
+main {
+    margin: 5vh auto;
+    background-color: var(--color-background);
+    width: 90vh;
+    height: 90vh;
+    border: var(--space-borders) solid var(--color-borders);
+}
+
+div {
+    background-color: var(--color-circle);
+    border: var(--space-borders) solid var(--color-borders);
+    border-radius: 50%;
+    margin: var(--space-innerspacing);
+    height: var(--space-circlesize);
+    width: var(--space-circlesize);
+    margin: 15% auto;
+    overflow: hidden;
+}
+
+h1 {
+    background-color: var(--color-square);
+    font-family: var(--font-text);
+    border: var(--space-borders) solid var(--color-borders);
+    width: var(--space-smallsquare);
+    height: var(--space-smallsquare);
+    font-size: 3rem;
+    margin: var(--space-squaremargin) 0 0 var(--space-squaremargin);
+    text-align: center;
+    padding-top: 40%;
+}
