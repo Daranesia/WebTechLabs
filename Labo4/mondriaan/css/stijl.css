@@ -2,7 +2,57 @@
 
 /* === tokens === */
 :root {
-
+    --color-blue: #2554ab;
+    --color-lila: #a090af;
+    --color-brown: #a16122;
+    --color-yellow: #e7c948;
+    --color-navy: #13234e;
+    --color-olive: #ae9310;
+    --color-red: #cd2424;
 }
 
 /* === your rules === */
+.schilderij {
+    margin: 15vh auto;
+    width: 70vh;
+    height: 70vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2vh;
+    background-color: var(--color-blue);
+    border: 2vh solid var(--color-blue);
+}
+
+div {
+    min-height: 5rem;
+}
+
+.lila { 
+    background-color: var(--color-lila); 
+    grid-column: 1 / 4;
+}
+
+.bruin { 
+    background-color: var(--color-brown);
+    grid-column: 4 / 5;
+}
+
+.geel { 
+    background-color: var(--color-yellow); 
+    grid-column: 1 / 2;
+}
+
+.marine { 
+    background-color: var(--color-navy); 
+    grid-column: 4 / 5;
+}
+
+.olijf { 
+    background-color: var(--color-olive); 
+    grid-column: 1 / 4;
+}
+
+.rood {
+    background-color: var(--color-red); 
+    grid-column: 4 / 5;
+}
