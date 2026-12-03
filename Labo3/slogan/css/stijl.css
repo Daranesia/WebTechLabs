@@ -12,9 +12,14 @@
 }
 
 /* === your rules === */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: var(--font-body);
-    box-sizing: border-box;
+    
     max-width: var(--width-max);
     text-align: center;
     margin: 12rem auto 0;
@@ -45,9 +50,10 @@ a {
     background-color: var(--color-ink);
     color: var(--color-paper);
     text-decoration: none;
-    padding: 0.5rem;
+    padding: 0.75rem;
     border: 0.1rem solid var(--color-ink);
-    border-radius: 0.5rem;
+    border-radius: 0.75rem;
+    display: inline-block;
 }
 
 a:hover, a:focus {
