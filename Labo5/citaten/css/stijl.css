@@ -6,3 +6,61 @@
 }
 
 /* === your rules === */
+* {
+    box-sizing: border-box;
+}
+
+.citaten {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.citaat {
+    padding: 1rem;
+    margin: 1.5rem;
+    border-left: 0.75rem solid black;
+    flex: 1 1 18rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+    p {
+        font-weight: 700;
+        padding-bottom: 1rem;
+    }
+    cite {
+        font-style: normal;
+    }
+}
+
+.blauw {
+    color: #1e5bd8;
+    border-color: #1e5bd8;
+}
+.roze {
+    color: #e88bb4;
+    border-color: #e88bb4;
+}
+.rood {
+    color: #c51f2a;
+    border-color: #c51f2a;
+}
+.oranje {
+    color: #d98c1a;
+    border-color: #d98c1a;
+}
+.groen {
+    color: #3b7a2a;
+    border-color: #3b7a2a;
+}
+.salie {
+    color: #8fb89a;
+    border-color: #8fb89a;
+}
+.paars {
+    color: #7b4fa3;
+    border-color: #7b4fa3;
+}
+.grijs {
+    color: #6b6b6b;
+    border-color: #6b6b6b;
+}
