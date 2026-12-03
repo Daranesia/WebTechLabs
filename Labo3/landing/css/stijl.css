@@ -2,7 +2,112 @@
 
 /* === tokens === */
 :root {
+    --color-banner: #c8b8ff;
+    --color-link: #5551ff;
+    --color-hero: #779cee;
+    --color-ink: #000000;
+    --color-paper: #ffffff;
+    --color-hover: #333333;
+    --hero-height: 80vh;
+    --font-text: Arial, Verdana;
 
 }
 
 /* === your rules === */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-text);
+}
+
+.banner {
+    background-color: var(--color-banner);
+    min-width: 100vw;
+    text-align: center;
+    padding: 1rem;
+}
+
+a {
+    color: var(--color-link);
+}
+
+a:hover, a:focus {
+    color: var(--color-hover);
+    text-decoration: underline;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: right;
+    margin: 2rem 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 2.5rem;
+}
+
+nav a {
+    color: var(--color-ink);
+    text-decoration: none;
+}
+
+main {
+    background-color: var(--color-hero);
+    min-height: var(--hero-height);
+    padding: 5rem;
+}
+
+article {
+    width: 50%;
+    display: inline-block;
+    text-align: left;
+    padding-right: 15%;
+}
+
+.afbeelding {
+    width: 50%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+article p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+article h1 {
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 2.25rem;
+}
+
+article h1+p {
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+    max-width: 85%;
+    margin-bottom: 2.5rem;
+}
+
+article a {
+    display: inline-block;
+    background-color: var(--color-ink);
+    color: var(--color-paper);
+    font-size: 1.25rem;
+    text-decoration: none;
+    padding: 1rem 1.75rem;
+    border-radius: 12px;
+}
+
+article a:hover, article a:focus {
+    text-decoration: underline;
+    background-color: var(--color-hover);
+    border-color: var(--color-hover);
+    color: var(--color-paper);
+}
+
+img {
+    width: 70%;
+}
