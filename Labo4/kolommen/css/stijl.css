@@ -2,7 +2,46 @@
 
 /* === tokens === */
 :root {
-
+    --color-columnfirst: darkturquoise;
+    --color-columnmiddle: darkviolet;
+    --color-columnlast: deepskyblue;
+    --font-family: Arial, Helvetica, Verdana;
+    --color-text: white;
+    --font-size: 4rem;
 }
 
 /* === your rules === */
+
+* {
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    gap: 4vw;
+    margin: 10vh 4vw;
+    height: 80vh;
+}
+
+div {
+    flex: 2;
+    background-color: var(--color-columnmiddle);
+    font-family: var(--font-family);
+    color: var(--color-text);
+    font-size: var(--font-size);
+    text-align: center;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+}
+
+div:first-child {
+    flex: 1;
+    background-color: var(--color-columnfirst);
+}
+
+div:last-child {
+    flex: 1;
+    background-color: var(--color-columnlast);
+}
