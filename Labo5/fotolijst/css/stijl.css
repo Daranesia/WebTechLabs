@@ -6,3 +6,57 @@
 }
 
 /* === your rules === */
+body {
+    background-color: #111111;
+}
+
+.lijst{
+    margin: 4rem auto;
+    text-align: center;
+    width: 36rem;
+    position: relative;
+
+    img {
+        object-fit: cover;
+        aspect-ratio: 1/1;
+        width: 100%;
+    }
+
+    figcaption {
+        margin-top: 1rem;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: #f3efe6;
+        font-size: 0.875rem;
+    }
+
+    .vlakje {
+        width: 6rem;
+        height: 6rem;
+        display: block;
+        position: absolute;
+    }
+    .roze  {
+        background-color: #f2a7d6;
+        top: 5rem;
+        left: 5rem;
+        z-index: 2;
+    }
+    .groen  {
+        background-color: #4e9a52;
+        top: 2rem;
+        left: 2rem;
+        z-index: 1;
+    }
+    .rood  {
+        background-color: #ea4d3d;
+        bottom: 3rem;
+        right: 3rem;
+        z-index: 2;
+    }
+    .lime  {
+        background-color: #b4f52d;
+        bottom: 6rem;
+        right: 6rem;
+        z-index: 1;
+    }
+}
