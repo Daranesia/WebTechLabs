@@ -2,7 +2,118 @@
 
 /* === tokens === */
 :root {
-
+    --color-paper: #f8f7f5;
+    --color-ink: #1a1a1a;
+    --color-damped: #6b6b6b;
+    --color-bar: #000000;
+    --color-active: #ffffff;
+    --color-footertext: #9a9a9a;
+    --font-name: Georgia;
 }
 
 /* === your rules === */
+html {
+    scroll-padding-top: 3.5rem;
+}
+
+body {
+    background-color: var(--color-paper);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-bar);
+    height: 3.5rem;
+    padding: 0 2rem;
+    align-items: center;
+    position: sticky;
+    top: 0;
+
+    .logo {
+        color: white;
+        font-family: var(--font-name);
+        font-size: 1.5rem;
+        text-decoration: none;
+        letter-spacing: 0.05rem;
+        font-weight: 700;
+    }
+
+
+    ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: right;
+        gap: 1.5rem;
+    }
+    li {
+        a {
+            color: var(--color-footertext);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-decoration: none;
+            text-transform: uppercase;
+            display: inline-block;
+            font-size: 0.8rem;
+            &:hover, &:active, &:hover {
+                color: var(--color-active)
+            }
+        }
+    }
+}
+
+main {
+    background-color: var(--color-paper);
+    max-width: 44rem;
+    padding: 2rem;
+    display: flex;
+    align-items: left;
+    flex-direction: column;
+    margin: 0 auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    .inhoud {
+        padding-left: 0;
+        margin-left:  1.25rem;
+        li {
+            align-self: left;
+        }       
+        a {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: black;
+        }
+    }
+    .intro {
+        color: var(--color-damped);
+    }
+    h1, h2 {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 2.5rem;
+        margin-bottom: 0.75rem;
+    }
+    .section  {
+        margin-bottom: 3rem;
+    }
+    h2 {
+        font-size: 1.75rem;
+        scroll-padding-top: 3.5rem;
+        margin: 1.5rem 0;
+    }
+    p {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: var(--color-ink);
+        line-height: 1.6;
+    }
+}
+
+footer {
+    background-color: black;
+    color: var(--color-footertext);
+    min-height: 3.5rem;
+    text-align: center;
+    p {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 0.875rem;
+        display:inline-block;
+        padding: 1rem;
+    }
+}
