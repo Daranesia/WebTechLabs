@@ -2,9 +2,49 @@
 
 /* === tokens === */
 :root {
-
+    --color-red: #b90020;
+    --color-green: #349803;
+    --color-blue: #006aff;
+    --color-yellow: #ffcd00;
 }
 
 /* === base: narrow screens first === */
+.vlak {
+    height: 25svh;
+}
+
+.rood {background-color: var(--color-red);}
+.groen {background-color: var(--color-green);}
+.geel {background-color: var(--color-yellow);}
+.blauw {background-color: var(--color-blue);}
 
 /* === media queries: below the base rules === */
+
+@media(width>600px) {
+    main {
+        display: flex;
+    }
+    .vlak {
+        height: 100svh;
+        width: 25svw;
+    }
+}
+
+@media(width>800px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        grid-template-areas:
+            "r g"
+            "yl b";
+    }
+    .vlak {
+        height: 50svh;
+        width: 50svw;
+    }
+    .rood {grid-area: r;}
+    .groen {grid-area: g;}
+    .geel {grid-area: yl;}
+    .blauw {grid-area: b;}
+}
