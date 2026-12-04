@@ -6,5 +6,56 @@
 }
 
 /* === base: narrow screens first === */
+.tribune {
+    display: flex;
+    flex-direction: column;
+    width: 100dvw;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    color: white;
+    background-color: white;
+    gap: 0.25vh;
+
+    .rij {
+        min-height: 10vh;
+        padding-top: 0.25rem;
+        padding-left: 0.75rem;
+    }
+
+    .r1 {background-color: #f4704e;}
+    .r2 {background-color: #1b6a8a;}
+    .r3 {background-color: #6b4a42;}
+    .r4 {background-color: #3d4f4a;}
+    .r5 {background-color: #1f6f63;}
+    .r6 {background-color: #ffc83d;}
+    .r7 {background-color: #ef5350;}
+    .r8 {background-color: #0a9d4f;}
+    .r9 {background-color: #d32f2f;}
+    .r10 {background-color: #ebe5dc; color:black;}
+}
 
 /* === media queries: below the base rules === */
+@media(width>1000px) {
+    .tribune {
+    display: grid;
+    width: 100dvw;
+    grid-template-columns: repeat(10, 1fr);
+
+    .rij {
+        min-height: 9.75vh;
+        padding-top: 0.25rem;
+        padding-left: 0.75rem;
+    }
+
+    .r1 {background-color: #f4704e;grid-column: 1/11;}
+    .r2 {background-color: #1b6a8a;grid-column: 2/11;}
+    .r3 {background-color: #6b4a42;grid-column: 3/11;}
+    .r4 {background-color: #3d4f4a;grid-column: 4/11;}
+    .r5 {background-color: #1f6f63;grid-column: 5/11;}
+    .r6 {background-color: #ffc83d;grid-column: 6/11;}
+    .r7 {background-color: #ef5350;grid-column: 7/11;}
+    .r8 {background-color: #0a9d4f;grid-column: 8/11;}
+    .r9 {background-color: #d32f2f;grid-column: 9/11;}
+    .r10 {background-color: #ebe5dc; color:black;grid-column: 10/11;}
+}
+}
