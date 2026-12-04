@@ -108,6 +108,9 @@ main {
         box-shadow: 0 0.5rem 2.5rem -1.5rem var(--color-damped);
         position: relative;
         overflow: hidden;
+        min-height: 20rem;
+        display: flex;
+        flex-direction: column;
 
         &:has(img) {
             padding: 0;
@@ -142,9 +145,8 @@ main {
             flex: 1;
 
             .prijs {
-                margin-top: auto;
+                margin: auto 0 0;
                 padding: 0;
-                margin: 0;
                 font-weight: 600;
                 color:var(--color-accent);
             }
