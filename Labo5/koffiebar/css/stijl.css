@@ -2,7 +2,183 @@
 
 /* === tokens === */
 :root {
-
+    --color-paper: #f4efe6;
+    --color-ink: #2b2b2b;
+    --color-damped: #6b6b6b;
+    --color-footer: #2f241d;
+    --color-accent: #c8742e;
+    --font-name: Georgia;
 }
 
 /* === your rules === */
+body {
+    display: grid;
+    background-color: var(--color-paper);
+    grid-template-columns: 16rem 1fr;
+    grid-template-rows: 3.5rem 1fr 3.5rem;
+    min-height: 100vh;
+    grid-template-areas:
+        "head head"
+        "sidebar mainpage"
+        "foot foot";
+}
+
+header {
+    grid-area: head;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-footer);
+    height: 3.5rem;
+    padding: 0 2rem;
+    align-items: center;
+    position: sticky;
+    top: 0;
+
+    .logo {
+        color: var(--color-accent);
+        font-family: var(--font-name);
+        font-size: 1.35rem;
+        text-decoration: none;
+        letter-spacing: 0.05rem;
+        font-weight: 400;
+    }
+
+
+    ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: right;
+        gap: 1.5rem;
+    }
+    li {
+        a {
+            color: var(--color-paper);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-decoration: none;
+            text-transform: uppercase;
+            display: inline-block;
+            font-size: 0.8rem;
+            &:hover, &:active, &:hover {
+                color: var(--color-accent)
+            }
+        }
+    }
+}
+
+aside {
+    grid-area: sidebar;
+    border-right: 1px solid #ddd5c8;
+    padding: 2rem;
+    
+    h2 { 
+        margin-bottom: 0.75rem;
+    }
+    p {
+        font-size: 0.875rem;
+        color: var(--color-damped);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        margin-bottom: 2rem;
+        line-height: 1.6;
+    }
+}
+
+main {
+    grid-area: mainpage;
+    padding: 2rem;
+
+    h1 {margin-bottom: 1rem;}
+    p {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 0.875rem;
+        margin-bottom: 1rem;
+    }
+    >p {color:var(--color-damped)}
+
+    .kaarten {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 1.5rem;
+        list-style: none;
+        padding: 1rem 0;
+    }
+    .kaart {
+        background-color: white;
+        border-radius: 0.5rem;
+        box-shadow: 0 0.5rem 2.5rem -1.5rem var(--color-damped);
+        position: relative;
+        overflow: hidden;
+
+        &:has(img) {
+            padding: 0;
+            img {
+                aspect-ratio: 4/3;
+                object-fit: cover;
+                width: 100%;
+                z-index: 1;
+                margin-bottom: 1.5rem;
+            }
+            div {
+                padding: 1.5rem;
+            }
+        }
+
+        &:not(:has(img))
+        {
+            padding: 0;
+            .badge {top: 0.75rem;}
+            div {
+                padding: 1.5rem;
+                border-top: 0.375rem solid var(--color-accent);
+            }
+        }
+
+        .tekst {
+            display: flex;
+            flex-direction: column;
+            justify-items: top;
+            align-items: left;
+            line-height: 1.6;
+            flex: 1;
+
+            .prijs {
+                margin-top: auto;
+                padding: 0;
+                margin: 0;
+                font-weight: 600;
+                color:var(--color-accent);
+            }
+        }
+    }
+
+    .badge {
+        text-transform: uppercase;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: white;
+        background-color: var(--color-accent);
+        border-radius: 1em;
+        width: fit-content;
+        text-align: center;
+        padding: 0.25rem 0.5rem;
+        font-size: 0.55rem;
+        position:absolute;
+        top: 0.5rem;
+        right: 0.5rem;
+        z-index: 3;
+    }
+}
+
+footer {
+    grid-area: foot;
+    background-color: var(--color-footer);
+    color: var(--color-paper);
+    min-height: 3.5rem;
+    text-align: center;
+    p {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 0.75rem;
+        display:inline-block;
+        padding: 1.25rem;
+        font-weight: 100;
+    }
+}
