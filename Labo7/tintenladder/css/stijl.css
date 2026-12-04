@@ -3,12 +3,12 @@
 /* === tokens === */
 :root {
     size: 32px;
-    --color-paper:     hsl(40 30% 97%);
-    --hue-ink:           210;
-    --color-ink:         hsl(var(--hue-ink) 25% 12%);
-    --color-muted:       hsl(var(--hue-ink) 10% 42%);
-    --header-font:       Georgia;
-    --header-lineheight:       1.2;
+    --color-paper: hsl(40 30% 97%);
+    --hue-ink: 210;
+    --color-ink: hsl(var(--hue-ink) 25% 12%);
+    --color-muted: hsl(var(--hue-ink) 10% 42%);
+    --header-font: Georgia;
+    --header-lineheight: 1.2;
     --header-size: 1.5rem;
     --subheader-size: 0.875rem;
     --subheader-padding: 2rem;
@@ -17,28 +17,47 @@
 }
 
 /* === base === */
+body {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+}
 header {
+    display: block;
     background: var(--color-paper);
     padding-left: var(--text-space-left);
+    padding: 1.5rem 0.5rem 0;
+    text-align: left;
+
+    h1 {
+        font-family: var(--header-font);
+        color: var(--color-ink);
+        font-size: var(--header-size);
+        line-height: var(--header-lineheight);
+    }
+    p {
+        display: inline-block;
+        font-family: var(--text-font);
+        color: var(--color-muted);
+        font-size: var(--subheader-lineheight);
+        padding: 0 0 var(--subheader-padding);
+        font-size: small;
+    }
 }
-header h1 {
-    font-family: var(--header-font);
-    color: var(--color-ink);
-    font-size: var(--header-size);
-    line-height: var(--header-lineheight);
+
+.ladder {
+    flex:  1;
+    display: flex;
+    flex-direction: column;
 }
-header p {
-    font-family: var(--header-font);
-    color: var(--color-muted);
-    font-size: var(--subheader-lineheight);
-    padding: var(--subheader-padding);
-}
+
 .trede {
     font-family: var(--text-font);
     color: var(--color-ink);
     font-size: var(--subheader-size);
-    height: 5vw;
     padding: var(--subheader-padding);
+    font-weight: 700;
+    flex: 1;
 }
 
 /* === the ten steps: one rule per step === */
