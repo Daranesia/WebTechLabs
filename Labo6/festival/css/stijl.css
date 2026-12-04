@@ -2,9 +2,85 @@
 
 /* === tokens === */
 :root {
-
+    --color-paper: #fff8ee;
+    --color-ink: #1a1a1a;
+    --color-damped: #6b6b6b;
+    --color-accent: #d6341c;
 }
 
 /* === base: narrow screens first === */
+body {
+    background-color: var(--color-paper);
+    color: var(--color-accent);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
 
+
+header {
+    >a {
+        display: inline-block;
+        box-sizing: border-box;
+        font-size: 2rem;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: #d6341c;
+        line-height: 1.6;
+        text-decoration: none;
+        text-align: center;
+        font-weight: 500;
+        margin: 2rem auto;
+    }
+    ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        width: 100dvw;
+        gap: 1rem;
+        justify-content: center;
+        margin: 0 auto;
+        align-items: center;
+    }
+    li a {
+        text-align: center;
+        box-sizing: border-box;
+        display: inline-block;
+        margin: auto;
+        font-weight: 700;
+        padding: 1rem;
+        border: 3px solid var(--color-accent);
+        border-radius: 2rem;
+        text-decoration: none;
+        color: var(--color-accent);
+        min-width: 10rem;
+        font-size: 0.875rem;
+        &:hover, &:active, &:focus {
+            background-color: var(--color-accent);
+            color: white;
+        }
+    }
+    margin-bottom: 2.5rem;
+}
+
+main {
+    h1 {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 3rem;
+        margin: 1rem 0;
+    }
+    .held {
+        padding: 4.5rem 1.5rem;
+        background-color: var(--color-accent);
+        color: white;
+        margin-bottom: 3rem;
+        p {
+            font-size: 0.875rem;
+        }
+    }
+}
 /* === media queries: below the base rules === */
+@media(width>=800px) {
+
+}
+
+@media(width>=1200px) {
+
+}
